@@ -1,4 +1,4 @@
-# ObsidianFlux-DataAlchemist
+# ai-data-cleaner
 
 LLM-assisted CSV/JSON schema analysis and transforms.
 

@@ -1,4 +1,4 @@
-# Directions — ObsidianFlux-DataAlchemist
+# Directions — ai-data-cleaner
 
 ## What this is
 CSV/JSON data alchemy agent. Describes schema, proposes transforms, and can emit cleaned CSV via LLM-guided rules (deterministic apply step).
